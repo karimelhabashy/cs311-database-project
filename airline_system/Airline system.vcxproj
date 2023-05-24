@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{14D303FE-89E3-49D9-9821-9E7A145B0692}</ProjectGuid>
+    <EnableManagedPackageReferenceSupport>true</EnableManagedPackageReferenceSupport>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>Airlinesystem</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Addaircraft.cpp" />
+    <ClCompile Include="Addflight.cpp" />
+    <ClCompile Include="Addnewuser.cpp" />
+    <ClCompile Include="Adminpanel.cpp" />
+    <ClCompile Include="BookFLight.cpp" />
+    <ClCompile Include="Bookflight1.cpp" />
+    <ClCompile Include="Cancelflight.cpp" />
+    <ClCompile Include="Chengeticket.cpp" />
+    <ClCompile Include="Flight.cpp" />
+    <ClCompile Include="LoginForm.cpp" />
+    <ClCompile Include="MyForm1.cpp" />
+    <ClCompile Include="Program.cpp" />
+    <ClCompile Include="Register.cpp" />
+    <ClCompile Include="RegisterAdmin.cpp" />
+    <ClCompile Include="ShowFlights.cpp" />
+    <ClCompile Include="Updateaircraft.cpp" />
+    <ClCompile Include="Updateflight.cpp" />
+    <ClCompile Include="Updateuser.cpp" />
+    <ClCompile Include="userform.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Addaircraft.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Addflight.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Addnewuser.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Admin.h" />
+    <ClInclude Include="Adminpanel.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="aircraft.h" />
+    <ClInclude Include="BookFLight.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Cancelflight.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Chengeticket.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Flight.h" />
+    <ClInclude Include="LoginForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="MyForm1.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Register.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="RegisterAdmin.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="ShowFlights.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Updateaircraft.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Updateflight.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Updateuser.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="User.h" />
+    <ClInclude Include="userform.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Addaircraft.resx">
+      <DependentUpon>Addaircraft.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Addflight.resx">
+      <DependentUpon>Addflight.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Addnewuser.resx">
+      <DependentUpon>Addnewuser.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Adminpanel.resx">
+      <DependentUpon>Adminpanel.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BookFLight.resx">
+      <DependentUpon>BookFLight.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cancelflight.resx">
+      <DependentUpon>Cancelflight.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Chengeticket.resx">
+      <DependentUpon>Chengeticket.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Register.resx">
+      <DependentUpon>Register.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegisterAdmin.resx">
+      <DependentUpon>RegisterAdmin.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShowFlights.resx">
+      <DependentUpon>ShowFlights.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Updateaircraft.resx">
+      <DependentUpon>Updateaircraft.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Updateflight.resx">
+      <DependentUpon>Updateflight.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Updateuser.resx">
+      <DependentUpon>Updateuser.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="userform.resx">
+      <DependentUpon>userform.h</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="$this.BackgroundImage.jpg" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

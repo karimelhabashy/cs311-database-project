@@ -1,0 +1,5 @@
+extracted/
+*.zip
+airline_system/Debug/
+airline_system/x64/
+airline_system/.vs/
